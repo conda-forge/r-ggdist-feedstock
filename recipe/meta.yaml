@@ -3,7 +3,7 @@
 
 package:
   name: r-ggdist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f35563b2ab9799f47db9ae90da3434cc0fa436426e979d0f143308510dfd3673
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
